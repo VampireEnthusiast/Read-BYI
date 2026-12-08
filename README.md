@@ -26,7 +26,7 @@ DNI: Dottore glazers/apologists (a fan of his villain character? i don't mind th
 
 ✩₊˚.⋆☾⋆⁺₊✧✩₊˚.⋆☾⋆⁺₊✧✩₊˚.⋆☾⋆⁺₊✧✩₊˚.⋆☾⋆⁺₊✧✩₊˚.⋆☾⋆⁺₊✧✩₊˚.⋆☾⋆⁺₊✧✩₊˚.⋆☾⋆⁺₊✧✩₊˚.⋆☾⋆⁺₊✧✩₊˚.⋆☾⋆⁺₊✧✩₊˚.⋆☾⋆⁺₊✧✩₊˚.⋆☾⋆⁺₊✧✩₊˚.⋆☾⋆⁺₊✧°❀⋆.ೃ࿔*:･
 
-Please don't interact with me if you ship: KAEYA X DILUC, PVC x SMC, Dottore x Wanderer/Collei/anyone who was his test subject and/or was hurt/traumatised/killed by him, ArleFuri/NeuviFuri, Dan Heng x Blade, Aglaea x Cipher, any kid character x any adult character (from all media), Also stay away if you tend to fetishize BL/GL or anything that isn't strictly sexual. Thank you.    ᶻ 𝗓 𐰁 .ᐟ
+Please don't interact with me if you ship: KAEYA X DILUC, PVC x SMC, Dottore x Wanderer/Collei/anyone who was his test subject and/or was hurt/traumatised/killed by him, ArleFuri/NeuviFuri, Dan Heng x Blade, Aglaea x Cipher, any kid character x any adult character & sibling x sibling (from all media), Also stay away if you tend to fetishize BL/GL or anything that isn't strictly sexual. Thank you.    ᶻ 𝗓 𐰁 .ᐟ
 
 ✩₊˚.⋆☾⋆⁺₊✧✩₊˚.⋆☾⋆⁺₊✧✩₊˚.⋆☾⋆⁺₊✧✩₊˚.⋆☾⋆⁺₊✧✩₊˚.⋆☾⋆⁺₊✧✩₊˚.⋆☾⋆⁺₊✧✩₊˚.⋆☾⋆⁺₊✧✩₊˚.⋆☾⋆⁺₊✧✩₊˚.⋆☾⋆⁺₊✧✩₊˚.⋆☾⋆⁺₊✧✩₊˚.⋆☾⋆⁺₊✧✩₊˚.⋆☾⋆⁺₊✧°❀⋆.ೃ࿔*:･
 
