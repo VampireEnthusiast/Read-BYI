@@ -13,7 +13,7 @@ IF I HAVE (in my pony name):
 
 *ੈ✩‧₊˚༺☆༻*ੈ✩‧₊˚*ੈ✩‧₊˚༻*ੈ✩‧₊˚*ੈ✩‧₊˚༺☆༻*ੈ✩₊˚༺☆༻*ੈ✩‧₊˚ִ  ࣪ ˖ ࣪ ᨰꫀᥣᥴ᥆ꩇꫀ !  ᰔ ִ ׄ*ੈ✩‧₊˚༺☆༻*ੈ✩‧₊˚*ੈ✩‧₊˚༺☆༻*✩‧₊˚*ੈ✩‧₊˚༺☆༻*ੈ✩‧₊˚✩‧₊˚༺☆
 
-If it's not too much to ask for - I am a very, heavily overthinking person. If (and only if I don't want to force anyone to do anything they're not comfortable with doing) you've hidden me or are going to hide me perhaps write on my strawpage or atabook (both anonymous!!) why so I know what did I do so I can avoid making anyone uncomfortable or hurt anyone in the future. I am not a hateful person and I just want to enjoy a silly pony social game. I really don't mean to be rude, nor disrespectful.
+If it's not too much to ask for - I am a very, heavily overthinking person. If (and only if I don't want to force anyone to do anything they're not comfortable with doing) you've hidden me or are going to hide me perhaps write on my strawpage or atabook (both anonymous!!) why, so I know what did I do so I can avoid making anyone uncomfortable or hurt anyone in the future. I am not a hateful person and I just want to enjoy a silly pony social game. I really don't mean to be rude, nor disrespectful. That would mean the world to me. Thank you in advance.
 
 *ੈ✩‧₊˚༺☆༻*ੈ✩‧₊˚*ੈ✩‧₊˚༻*ੈ✩‧₊˚*ੈ✩‧₊˚༺☆༻*ੈ✩₊˚༺☆༻*ੈ✩‧₊˚ִ  ࣪ ˖ ࣪ ᨰꫀᥣᥴ᥆ꩇꫀ !  ᰔ ִ ׄ*ੈ✩‧₊˚༺☆༻*ੈ✩‧₊˚*ੈ✩‧₊˚༺☆༻*✩‧₊˚*ੈ✩‧₊˚༺☆༻*ੈ✩‧₊˚✩‧₊˚༺☆
 
